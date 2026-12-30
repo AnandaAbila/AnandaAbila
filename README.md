@@ -37,14 +37,6 @@ Ongoing systems, hardware iterations, and modular robotics development:
 
 ---
 
-### Selected Milestones & Campus Builds
-- **Finalist — IBDC ITB 2027 (`C3xTRO`)**: Automation Lead *(physical fabrication starting early Jan 2027)*
-- **Hybrid-Navigation AGV (Research Paper)**: Line-tracking + MFRC522 RFID waypoint navigation + HC-SR04 ultrasonic obstacle avoidance
-- **Automated Humidifier Prototype**: Arduino Uno + SHT31 I2C sensor + F5305S MOSFET ON/OFF control
-- **BRUSHKIM (PKM-KC Proposal)**: Dual-MCU architecture & control/vision concept *(in planning)*
-
----
-
 ### Contact
 - **Email:** [mail.anandaabila@gmail.com](mailto:mail.anandaabila@gmail.com)
 - **LinkedIn:** [linkedin.com/in/ananda-abila](https://www.linkedin.com/in/ananda-abila)
